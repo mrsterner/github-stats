@@ -134,10 +134,10 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #b07219; 
-  width: 70.978%;
+  width: 70.979%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 25.921%;
+  width: 25.920%;
 " class="progress-item"></span><span style="
   background-color: #355570; 
   width: 0.845%;
@@ -241,7 +241,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">GDScript</span>
-  <span class="percent">0.85%</span>
+  <span class="percent">0.84%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
